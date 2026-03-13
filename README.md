@@ -4,7 +4,7 @@ Run a minimal Express server that proxies chat requests to OpenAI.
 
 Setup
 
-1. Ensure your `.env` contains `OPENAI_API_KEY` (you already added it).
+1. Ensure your `.env` contains `OPENAI_API_KEY` 
 2. Install dependencies:
 
 ```bash
